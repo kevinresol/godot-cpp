@@ -1637,7 +1637,7 @@ def generate_engine_class_header(class_api, used_classes, fully_used_classes, us
 
             if vararg:
                 result.append("")
-                result.append("private:")
+                # result.append("private:")
 
             method_signature = "\t"
             method_signature += make_signature(
@@ -2181,7 +2181,7 @@ def generate_utility_functions(api, output_dir):
 
         if vararg:
             header.append("")
-            header.append("private:")
+            # header.append("private:")
 
         function_signature = "\t"
         function_signature += make_signature("UtilityFunctions", function, for_header=True, static=True)
