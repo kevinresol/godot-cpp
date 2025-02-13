@@ -2249,8 +2249,8 @@ def make_signature(
         if "is_virtual" in function_data and function_data["is_virtual"]:
             function_signature += "virtual "
 
-        if is_vararg:
-            function_signature += "private: "
+        # if is_vararg:
+        #     function_signature += "private: "
 
         if static:
             function_signature += "static "
